@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://google.com",
+    "titulo": "Google",
+    "links": [
+      "https://mail.google.com/mail/&ogbl",
+      "https://www.google.com/imghp?hl=pt-PT&ogbl",
+      "https://www.google.pt/intl/pt-PT/about/products",
+      "https://accounts.google.com/ServiceLogin?hl=pt-PT&passive=true&continue=https://www.google.com/&ec=GAZAmgQ",
+      "https://google.com/advanced_search?hl=pt-PT&authuser=0",
+      "https://google.com/intl/pt-PT/ads/",
+      "http://www.google.pt/intl/pt-PT/services/",
+      "https://google.com/intl/pt-PT/about.html",
+      "https://www.google.com/setprefdomain?prefdom=PT&prev=https://www.google.pt/&sig=K_h1_1JN7GaIhT1C6c9Sua7qx-ilc%3D",
+      "https://google.com/intl/pt-PT/policies/privacy/",
+      "https://google.com/intl/pt-PT/policies/terms/"
+    ]
+  }
+]
